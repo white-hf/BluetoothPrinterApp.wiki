@@ -28,7 +28,7 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 
 **Contact Us**
 
-If you have any questions about this Privacy Policy, please contact us at: [Your Support Email Address]
+If you have any questions about this Privacy Policy, please contact us at: dandelion.studio.dev@gmail.com
 
 ---
 
@@ -62,4 +62,4 @@ If you have any questions about this Privacy Policy, please contact us at: [Your
 
 **联系我们**
 
-如果您对本隐私政策有任何疑问，请通过以下方式联系我们：[你的支持邮箱地址]
+如果您对本隐私政策有任何疑问，请通过以下方式联系我们：dandelion.studio.dev@gmail.com
